@@ -11,4 +11,6 @@ The also PHP extensions are also required but are typically almost always presen
 - php-font-lib
 - php-svg-lib
 
+You'll also need terminal access
+
 And finally, the last requirement is is well duhh,  a school.
