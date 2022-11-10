@@ -3,11 +3,23 @@
 Before installing, check out the [requirements](https://github.com/yungifez/skuul/wiki/Requirements)
 
 There are currently two ways to install this project, they are
-1. [Using Git For Installation](#using-git-for-installation)
 1. [Using composer for installation](#using-composer-for-installation)
+1. [Using Git For Installation](#using-git-for-installation)
+
+## Using Composer for installation
+This makes use of [composer](https://getcomposer.org) and is the preferred method of installation, to install using composer,
+- Using the composer create-project command, create a new Skuul project. Note folder-name is the name of the folder you want to install the project at.
+``` shell
+composer create-project yungifez/skuul --keep-vcs folder-name
+``` 
+Note, the --keep-vcs is very important for updates
+-Switch to the newly created project
+``` shell
+cd folder-name
+``` 
 
 ## Using git for installation
-This uses git and is the preferred method of installation as it makes updates way easier
+This uses git and is the preferred method of installation
 At the directory where you want this project, follow the following steps
 - Clone the project
 ``` shell
@@ -21,17 +33,6 @@ git checkout latest
 ``` shell
 git checkout latest
 ```
-
-## Using Composer for installation
-This makes use of [composer](https://getcomposer.org) , to install using composer,
-- Using the composer create-project command, create a new Skuul project. Note folder-name is the name of the folder you want to install the project at.
-``` shell
-composer create-project yungifez/skuul folder-name
-``` 
--Switch to the newly created project
-``` shell
-cd folder-name
-``` 
 
 # Setup
 - To fast track part of the set up process, you could use the command below to take you through setup or you could do it manually
